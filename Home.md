@@ -1,10 +1,8 @@
-Welcome to the MediTree wiki!
-
 ## Project Overview
 
-### MediTree
+### MediTree Wiki
 
-#### Sustainable Identification and Research of Medicinal Trees for Healthcare and Conservation
+**Sustainable Identification and Research of Medicinal Trees for Healthcare and Conservation**
 
 ------
 
