@@ -1,21 +1,5 @@
 # MediTree Wiki
 
-**Sustainable Identification and Research of Medicinal Trees for Healthcare and Conservation**
-
-------
-## 📖 Table of Contents
-
-1. Project Initialization 
-2. Project Impact
-3. AI Integration 
-4. Implementation Roadmaps
-5. Microsoft Services Integration
-6. Contribution guidelines
-7. Research Resources
-
-
-----
-
 # Project Initialization
 
 **_Empowering Green Growth Through Technology_**
