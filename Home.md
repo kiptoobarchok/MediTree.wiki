@@ -2,8 +2,6 @@
 
 # Project Initialization
 
-**_Empowering Green Growth Through Technology_**
-
 ###### 🌱 The Problem We're Solving
 
 Kenya faces critical environmental challenges
