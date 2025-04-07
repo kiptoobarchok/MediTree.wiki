@@ -102,6 +102,9 @@ MediTree directly supports:
 1. Carbon Footprint Tracker
 Technical Specs:
 
+![image](https://github.com/user-attachments/assets/d7a28322-ca5f-49de-8506-3845a4fe068c)
+ Tree Carbon Calculator: Estimate CO₂ sequestration based on species, age, and location
+
 - Algorithm:
 ```
 CO₂ = SpeciesFactor × (TrunkDiameter^2) × Height × GrowthRate × 0.785
@@ -138,7 +141,6 @@ Key Integration Points:
 
 #### Power BI Templates:
 
-[Download Carbon Dashboard Template](https://example.com/pbi-template)
 
 - Configuration guide for nursery location maps
 ------------------------------------------------------------------
