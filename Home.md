@@ -104,6 +104,7 @@ Technical Specs:
 
 ![image](https://github.com/user-attachments/assets/d7a28322-ca5f-49de-8506-3845a4fe068c)
  Tree Carbon Calculator: Estimate CO₂ sequestration based on species, age, and location
+[Power Bi Dashboard](https://app.fabric.microsoft.com/Redirect?action=OpenReport&appId=5546ad81-dcdd-465e-a60a-37b97d3122bb&reportObjectId=3d3a9923-d0d2-44c4-93f0-e888ce567fb3&ctid=dc5bc0de-2c0e-4ff9-a169-18326fbc11d7&reportPage=8cc03f57c1eab2c2f02b&pbi_source=appShareLink&portalSessionId=c5a3acea-6214-47b3-b108-f7142b5ad76e)
 
 - Algorithm:
 ```
